@@ -40,6 +40,10 @@ An AI-driven narrative RPG engine built solo in React/TypeScript. Custom LLM que
 
 A proof-of-concept workflow showing how AI agents can automate the entire content lifecycle, from code change to published content update. Covers opportunity assessment, pipeline design, tool selection, accessibility automation, trade-off analysis, and a phased rollout plan. The workflow pattern has been validated in production at Redwood Software, where FlareGuard automated content quality scoring and eliminated customer escalations to zero.
 
+### [AI Enablement Practice Briefs](https://maughtycat.github.io/portfolio/projects/ai-enablement.html)
+
+Three practice briefs from my AI enablement work, built from scratch with AI tools using invented inputs (illustrative examples, not real data): a first-day setup guide with a self-check script, a same-prompt model comparison kit with a grading sheet written before the runs, and a plain-language rewrite kit tested with readers. Each brief states its limits. The thread through them is the same as my day work: turn something confusing into something a new person can follow, and test the claim before repeating it.
+
 ### [Writing Samples](https://maughtycat.github.io/portfolio/samples.html)
 
 Selected work across technical documentation and content engineering -- including context for who each piece was for, what problem it solved, and how I validated accuracy.
@@ -56,7 +60,7 @@ Interactive resume -- scannable or narrative, expanded or collapsed. No PDF down
 
 ## Who I Am
 
-I'm a technical writer who engineers systems, not just documents them. Seven years of experience building documentation for enterprise software, hardware products, and IoT platforms -- and for the last year, building the AI systems that generate content itself.
+I'm a technical writer who engineers systems, not just documents them. Seven years of experience building documentation for enterprise software, hardware products, and IoT platforms -- and for the last year, building the AI systems that generate content itself. Today I work as a Senior Analyst in AI enablement, helping people learn to use AI tools well and building the guides and workflows that make that easier.
 
 I work in Markdown, Git, and TypeScript daily. I use AI coding agents (Claude Code, Codex, Cursor, Cline, Hermes Agent, Kilo) as force multipliers for both writing and engineering tasks. I believe docs-as-code is the only sustainable approach to technical content at scale, and I believe prompt engineering is the new technical writing.
 
